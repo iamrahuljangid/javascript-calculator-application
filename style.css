@@ -1,0 +1,123 @@
+/* Default browser spacing reset kar rahe hain */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Calculator ko page ke center mein rakh rahe hain */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Calculator ka main container */
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    background-color: #172033;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #94a3b8;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Previous aur current value ka display */
+.display {
+    background-color: #0f172a;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: right;
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+}
+
+#previous-value {
+    color: #94a3b8;
+    font-size: 16px;
+    min-height: 22px;
+    margin-bottom: 10px;
+}
+
+#current-value {
+    color: #ffffff;
+    font-size: 36px;
+    min-height: 45px;
+}
+
+/* Buttons ko 4 columns mein arrange kar rahe hain */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Sabhi buttons ki common styling */
+button {
+    min-height: 60px;
+    border: none;
+    border-radius: 10px;
+    background-color: #273449;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #3b4a61;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+/* Special action buttons */
+.action {
+    background-color: #475569;
+}
+
+/* Mathematical operator buttons */
+.operator {
+    background-color: #854d0e;
+}
+
+.operator:hover {
+    background-color: #a16207;
+}
+
+/* Equal button */
+.equal {
+    background-color: #2563eb;
+}
+
+.equal:hover {
+    background-color: #1d4ed8;
+}
+
+/* Small screen ke liye responsive styling */
+@media (max-width: 360px) {
+    .calculator {
+        padding: 15px;
+    }
+
+    button {
+        font-size: 18px;
+        min-height: 50px;
+    }
+}
