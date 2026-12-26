@@ -182,3 +182,7 @@ my frontend development and problem-solving skills.
 ---
 
 If you find this project useful, consider giving it a star.
+
+## Live Demo
+
+[View Live Calculator](https://iamrahuljangid.github.io/javascript-calculator-application/)
